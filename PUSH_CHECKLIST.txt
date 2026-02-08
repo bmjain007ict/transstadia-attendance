@@ -1,0 +1,135 @@
+═══════════════════════════════════════════════════════════
+  GITHUB PUSH CHECKLIST - Follow in Order
+═══════════════════════════════════════════════════════════
+
+BEFORE YOU START:
+─────────────────────────────────────────────────────────
+[ ] Git installed (check: git --version)
+[ ] GitHub account created
+[ ] Know your GitHub username
+
+═══════════════════════════════════════════════════════════
+
+STEP 1: CREATE REPOSITORY ON GITHUB
+─────────────────────────────────────────────────────────
+[ ] Go to: https://github.com/new
+[ ] Repository name: transstadia-attendance
+[ ] Description: Online Attendance Tracking System
+[ ] Visibility: Public or Private
+[ ] DO NOT check "Initialize with README"
+[ ] Click "Create repository"
+[ ] Keep the page open
+
+═══════════════════════════════════════════════════════════
+
+STEP 2: OPEN COMMAND PROMPT
+─────────────────────────────────────────────────────────
+[ ] Press Windows + R
+[ ] Type: cmd
+[ ] Press Enter
+
+═══════════════════════════════════════════════════════════
+
+STEP 3: RUN THESE COMMANDS (Copy & Paste Each)
+─────────────────────────────────────────────────────────
+
+Command 1: Navigate to project
+───────────────────────────────
+cd "C:\Users\Bhavesh Jain\Downloads\Attendance Website\project"
+
+Command 2: Initialize git
+───────────────────────────────
+git init
+
+Command 3: Add all files
+───────────────────────────────
+git add .
+
+Command 4: Create commit
+───────────────────────────────
+git commit -m "Initial commit: Transstadia Attendance System"
+
+Command 5: Add remote (REPLACE YOUR_USERNAME!)
+───────────────────────────────
+git remote add origin https://github.com/YOUR_USERNAME/transstadia-attendance.git
+
+Example: If username is "bhaveshjain":
+git remote add origin https://github.com/bhaveshjain/transstadia-attendance.git
+
+Command 6: Set main branch
+───────────────────────────────
+git branch -M main
+
+Command 7: Push to GitHub
+───────────────────────────────
+git push -u origin main
+
+═══════════════════════════════════════════════════════════
+
+STEP 4: ENTER CREDENTIALS
+─────────────────────────────────────────────────────────
+When prompted:
+
+Username: [Your GitHub username]
+
+Password: [Personal Access Token - NOT your password!]
+
+Get Token:
+1. Go to: https://github.com/settings/tokens
+2. Click "Generate new token (classic)"
+3. Name: Transstadia Attendance
+4. Check: repo
+5. Click "Generate token"
+6. COPY THE TOKEN
+7. Paste as password
+
+═══════════════════════════════════════════════════════════
+
+STEP 5: VERIFY SUCCESS
+─────────────────────────────────────────────────────────
+[ ] See "Branch 'main' set up to track..." message
+[ ] No error messages
+[ ] Go to: https://github.com/YOUR_USERNAME/transstadia-attendance
+[ ] See your code on GitHub
+
+═══════════════════════════════════════════════════════════
+
+STEP 6: DEPLOY TO VERCEL
+─────────────────────────────────────────────────────────
+[ ] Go to: https://vercel.com
+[ ] Click "Sign Up" → "Continue with GitHub"
+[ ] Click "Add New Project"
+[ ] Select: transstadia-attendance
+[ ] Click "Import"
+[ ] Click "Deploy"
+[ ] Wait 30-60 seconds
+[ ] Get your URL: https://transstadia-attendance.vercel.app
+
+═══════════════════════════════════════════════════════════
+
+STEP 7: TEST YOUR LIVE SITE
+─────────────────────────────────────────────────────────
+[ ] Open your Vercel URL
+[ ] Test admin login: admin@tsuniv.edu.in / Admin@123
+[ ] Test student login: aarya.h.bagda@tsuniv.edu.in / TU@12345
+[ ] Check mobile responsiveness
+[ ] Verify Google Sheets links work
+
+═══════════════════════════════════════════════════════════
+
+✅ DONE! YOUR SITE IS LIVE!
+
+Your GitHub: https://github.com/YOUR_USERNAME/transstadia-attendance
+Your Website: https://transstadia-attendance.vercel.app
+
+═══════════════════════════════════════════════════════════
+
+FUTURE UPDATES:
+To push changes:
+  git add .
+  git commit -m "Update message"
+  git push
+
+Vercel auto-deploys!
+
+═══════════════════════════════════════════════════════════
