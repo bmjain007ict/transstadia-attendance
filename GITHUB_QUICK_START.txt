@@ -1,0 +1,70 @@
+═══════════════════════════════════════════════════════════
+  GITHUB SETUP - QUICK START GUIDE
+═══════════════════════════════════════════════════════════
+
+OPTION 1: USE THE AUTOMATED SCRIPT (EASIEST)
+─────────────────────────────────────────────────────────
+
+1. Double-click: push-to-github.bat
+2. Follow the prompts
+3. Done!
+
+═══════════════════════════════════════════════════════════
+
+OPTION 2: MANUAL SETUP (5 COMMANDS)
+─────────────────────────────────────────────────────────
+
+Step 1: Create Repository on GitHub
+   → Go to: https://github.com/new
+   → Name: transstadia-attendance
+   → Click "Create repository"
+
+Step 2: Run These Commands
+   (Replace YOUR_USERNAME with your GitHub username)
+
+   cd "C:\Users\Bhavesh Jain\Downloads\Attendance Website\project"
+   git init
+   git add .
+   git commit -m "Initial commit: Transstadia Attendance System"
+   git remote add origin https://github.com/YOUR_USERNAME/transstadia-attendance.git
+   git push -u origin main
+
+Step 3: Enter Credentials
+   → Username: Your GitHub username
+   → Password: Personal Access Token (get from https://github.com/settings/tokens)
+
+═══════════════════════════════════════════════════════════
+
+YOUR GITHUB REPOSITORY WILL BE:
+https://github.com/YOUR_USERNAME/transstadia-attendance
+
+═══════════════════════════════════════════════════════════
+
+AFTER PUSHING TO GITHUB:
+
+Deploy Automatically:
+1. Go to https://vercel.com
+2. Sign in with GitHub
+3. Click "Import Project"
+4. Select your repository
+5. Click "Deploy"
+
+Your site will be live at:
+https://transstadia-attendance.vercel.app
+
+═══════════════════════════════════════════════════════════
+
+FUTURE UPDATES:
+
+To push changes to GitHub:
+   git add .
+   git commit -m "Your update message"
+   git push
+
+═══════════════════════════════════════════════════════════
+
+NEED HELP?
+→ See: GITHUB_SETUP.md (detailed guide)
+→ GitHub Docs: https://docs.github.com
+
+═══════════════════════════════════════════════════════════

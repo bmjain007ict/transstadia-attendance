@@ -1,0 +1,68 @@
+═══════════════════════════════════════════════════════════
+  DEPLOY YOUR ATTENDANCE SYSTEM IN 3 COMMANDS
+═══════════════════════════════════════════════════════════
+
+OPTION 1: VERCEL (RECOMMENDED - FASTEST)
+─────────────────────────────────────────
+
+1. Install Vercel:
+   npm install -g vercel
+
+2. Deploy:
+   vercel
+
+3. Production:
+   vercel --prod
+
+Your site will be live at: https://your-project.vercel.app
+
+═══════════════════════════════════════════════════════════
+
+OPTION 2: USE THE DEPLOY SCRIPT
+─────────────────────────────────────────
+
+Just double-click: deploy.bat
+
+Then choose option 1 (Vercel)
+
+═══════════════════════════════════════════════════════════
+
+OPTION 3: NETLIFY
+─────────────────────────────────────────
+
+1. Install Netlify:
+   npm install -g netlify-cli
+
+2. Deploy:
+   netlify deploy --prod
+
+═══════════════════════════════════════════════════════════
+
+OPTION 4: MANUAL UPLOAD
+─────────────────────────────────────────
+
+1. Build:
+   npm run build
+
+2. Upload the 'dist' folder to:
+   - Vercel.com (drag & drop)
+   - Netlify.com (drag & drop)
+   - Any hosting service
+
+═══════════════════════════════════════════════════════════
+
+FREE DOMAIN OPTIONS:
+- Vercel: your-project.vercel.app (automatic)
+- Netlify: your-project.netlify.app (automatic)
+- Freenom: Get free .tk, .ml, .ga domains
+- Custom domain: Add later in dashboard
+
+═══════════════════════════════════════════════════════════
+
+AFTER DEPLOYMENT:
+✓ Test admin login: admin@tsuniv.edu.in / Admin@123
+✓ Test student login: aarya.h.bagda@tsuniv.edu.in / TU@12345
+✓ Share URL with students
+✓ Enjoy! 🎉
+
+═══════════════════════════════════════════════════════════
